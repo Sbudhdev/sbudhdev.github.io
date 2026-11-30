@@ -303,7 +303,7 @@ section.vid::after {
   gap: var(--gap);
   align-items: start;
   padding: 1rem;
-  background-color: #1E1E1E;
+  background-color: #444444;
 }
 
 /* Card (no grid lines) */
