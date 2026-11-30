@@ -1,7 +1,7 @@
 * {
   margin: 0;
   box-sizing: border-box;
-  background-color: #444444;
+  background-color: #1E1E1E;
 }
 
 @font-face {
@@ -267,12 +267,12 @@ section.vid::after {
   width: 90%;            /* responsive sizing */
   display: block;
   text-align: center; 
-  background-color: #444444;   /* centers inline images if you prefer */
+  background-color: #1E1E1E;   /* centers inline images if you prefer */
 }
 
 /* The image itself */
 .hero-gif-img {
-  background-color: #444444;
+  background-color: #1E1E1E;
   display: block;
   width: 200%;
   height: auto;          /* preserve aspect ratio */
@@ -303,12 +303,12 @@ section.vid::after {
   gap: var(--gap);
   align-items: start;
   padding: 1rem;
-  background-color: #444444;
+  background-color: #1E1E1E;
 }
 
 /* Card (no grid lines) */
 .card{
-  background-color: #242424;
+  background-color: #444444;
   border-radius: var(--card-radius);
   box-shadow: var(--card-elev);
   overflow: hidden;
